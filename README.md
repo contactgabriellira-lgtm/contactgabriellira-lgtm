@@ -1,16 +1,15 @@
-## Hi there 👋
+# Gabriel da Silva Lira
 
-<!--
-**contactgabriellira-lgtm/contactgabriellira-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Trabalho na operação logística do Distrito Industrial de Manaus e venho estudando programação por conta própria.
 
-Here are some ideas to get you started:
+Gosto de criar ferramentas simples, a partir do que conheço da rotina, para organizar o trabalho, reduzir retrabalho e ajudar quem está do outro lado a entender melhor o próprio dia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos em destaque
+
+**[verifica-ai](https://github.com/contactgabriellira-lgtm/verifica-ai)**, uma calculadora de contracheque para responder aquela dúvida que quase todo mundo já teve: “quanto vou receber mesmo?” Ela considera a nova escala 5x2, horas extras, adicional noturno, adiantamento, faltas e cada desconto separado, tudo explicado em linguagem simples. Tem aplicativo para Android na página de versões do projeto.
+
+**[Leitor Universal](https://github.com/contactgabriellira-lgtm/leitor-universal)**, um aplicativo só para abrir qualquer documento no celular: PDF, Word, planilhas, apresentações, texto, imagens, livro digital, arquivos compactados, áudio e vídeo. Funciona sem internet e nenhum documento fica salvo no aplicativo.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/bylira/)
